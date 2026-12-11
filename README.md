@@ -39,5 +39,4 @@ The project uses the US 2020 Traffic Accidents dataset from Kaggle, containing 3
 ## Project Objective
 To demonstrate how Apache Spark can efficiently integrate, process, and analyse multiple related datasets to identify meaningful patterns in US traffic accident data.
 
-## Author
-**Soumalya Sett**
+
